@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H.M.N.G. Sakalasuriya | Portfolio</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #1a3a5c;
+      --accent: #2e7d32;
+      --light: #f4f7f9;
+      --text: #333;
+      --muted: #666;
+    }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); background: #fff; line-height: 1.7; }
+
+    /* NAV */
+    nav { background: var(--primary); padding: 0 2rem; position: sticky; top: 0; z-index: 100; }
+    nav ul { display: flex; list-style: none; gap: 0; }
+    nav ul li a { display: block; padding: 1.1rem 1.2rem; color: #fff; text-decoration: none; font-size: 0.9rem; letter-spacing: 0.04em; transition: background 0.2s; }
+    nav ul li a:hover { background: rgba(255,255,255,0.15); }
+
+    /* HERO */
+    .hero { background: linear-gradient(135deg, var(--primary) 60%, #2a5298 100%); color: #fff; padding: 5rem 2rem 4rem; text-align: center; }
+    .hero img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; margin-bottom: 1.5rem; }
+    .hero h1 { font-size: 2.4rem; font-weight: 700; margin-bottom: 0.3rem; }
+    .hero p.tagline { font-size: 1.1rem; opacity: 0.88; max-width: 620px; margin: 0.5rem auto 1.5rem; }
+    .hero a.btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.7rem 1.8rem; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
+    .hero a.btn:hover { background: #1b5e20; }
+
+    /* SECTIONS */
+    section { padding: 4rem 2rem; max-width: 900px; margin: 0 auto; }
+    section:nth-child(even) { background: var(--light); max-width: 100%; }
+    section:nth-child(even) > .inner { max-width: 900px; margin: 0 auto; }
+    h2.section-title { font-size: 1.7rem; color: var(--primary); border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 0.3rem; margin-bottom: 2rem; }
+
+    /* ABOUT */
+    .about-grid { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
+    .about-text { flex: 1; min-width: 260px; }
+
+    /* EDUCATION */
+    .timeline { border-left: 3px solid var(--accent); padding-left: 1.5rem; }
+    .timeline-item { margin-bottom: 2rem; position: relative; }
+    .timeline-item::before { content: ''; position: absolute; left: -1.85rem; top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+    .timeline-item h3 { font-size: 1.05rem; color: var(--primary); font-weight: 600; }
+    .timeline-item .year { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.3rem; }
+    .timeline-item p, .timeline-item ul { font-size: 0.95rem; }
+    .timeline-item ul { margin-left: 1rem; }
+
+    /* SKILLS */
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .skill-tag { background: var(--primary); color: #fff; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.88rem; }
+
+    /* HOBBIES */
+    .hobbies-list { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .hobby-tag { background: var(--accent); color: #fff; padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.88rem; }
+
+    /* CONTACT */
+    .contact-info a { color: var(--accent); text-decoration: none; }
+    .contact-info a:hover { text-decoration: underline; }
+    .contact-info p { margin-bottom: 0.5rem; }
+
+    /* FOOTER */
+    footer { background: var(--primary); color: rgba(255,255,255,0.7); text-align: center; padding: 1.5rem; font-size: 0.88rem; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.8rem; }
+      nav ul { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#activities">Activities</a></li>
+    <li><a href="#hobbies">Hobbies</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO / ABOUT -->
+<div class="hero" id="about">
+  <img src="https://media.base44.com/images/public/6a5fecd1ede40ac92c3b8e80/8234ec4fd_photojpg.jpg" alt="H.M.N.G. Sakalasuriya" />
+  <h1>H.M.N.G. Sakalasuriya</h1>
+  <p class="tagline">BSc (Hons) Biotechnology Undergraduate at SLIIT &bull; Aspiring Research Scientist</p>
+  <a href="#contact" class="btn">Get in Touch</a>
+</div>
+
+<!-- ABOUT ME -->
+<section>
+  <h2 class="section-title">About Me</h2>
+  <div class="about-text">
+    <p>
+      I am a highly motivated and passionate Biotechnology undergraduate at SLIIT, seeking opportunities to apply my scientific knowledge and analytical skills in a research-oriented environment. I am committed to contributing to impactful discoveries in the life sciences while continuously developing my expertise toward a fulfilling career as a Research Scientist.
+    </p>
+    <p style="margin-top:0.8rem;">
+      I am an active member of the SLIIT Biotechnology student community, regularly participating in volunteer and networking events organised by the community. I pride myself on strong communication skills, analytical thinking, and the ability to collaborate effectively in team settings.
+    </p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section style="background: var(--light); max-width:100%; padding: 4rem 2rem;">
+  <div style="max-width:900px; margin:0 auto;">
+    <h2 class="section-title">Educational Qualifications</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="year">2023 – Present</div>
+        <h3>BSc (Hons) in Biotechnology</h3>
+        <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+        <p>🏆 Dean's List Award recipient — maintained a high grade point average and academic excellence.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="year">Higher Education — G.C.E. A/L</div>
+        <h3>Advanced Level — Isipathana College, Colombo</h3>
+        <ul>
+          <li>Chemistry (S)</li>
+          <li>Physics (S)</li>
+          <li>Biology (S)</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <div class="year">Secondary Education — G.C.E. O/L</div>
+        <h3>Ordinary Level — Isipathana College, Colombo</h3>
+        <ul>
+          <li>Buddhism – A</li>
+          <li>Sinhala Language &amp; Literature – B</li>
+          <li>English Language – B</li>
+          <li>Mathematics – B</li>
+          <li>History – C</li>
+          <li>Science – A</li>
+          <li>Music (Oriental) – A</li>
+          <li>Business &amp; Accounting Studies – B</li>
+          <li>Health &amp; Physical Education – A</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills-grid">
+    <span class="skill-tag">Basic Lab Techniques</span>
+    <span class="skill-tag">Pipetting &amp; Microscopy</span>
+    <span class="skill-tag">Centrifugation</span>
+    <span class="skill-tag">Aseptic / Sterile Technique</span>
+    <span class="skill-tag">Sample Preparation &amp; Analysis</span>
+    <span class="skill-tag">PCR Basics</span>
+    <span class="skill-tag">Gel Electrophoresis</span>
+    <span class="skill-tag">Analytical Thinking</span>
+    <span class="skill-tag">Teamwork &amp; Collaboration</span>
+    <span class="skill-tag">Problem Solving</span>
+    <span class="skill-tag">Communication</span>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities" style="background: var(--light); max-width:100%; padding: 4rem 2rem;">
+  <div style="max-width:900px; margin:0 auto;">
+    <h2 class="section-title">Activities &amp; Community</h2>
+    <p>Active member of the <strong>SLIIT Biotechnology Student Community</strong> — participated in various volunteer and networking events organised by the community. These experiences have strengthened my interpersonal skills and deepened my commitment to the life sciences field.</p>
+  </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <h2 class="section-title">Hobbies</h2>
+  <div class="hobbies-list">
+    <span class="hobby-tag">🎵 Oriental Music</span>
+    <span class="hobby-tag">📚 Reading</span>
+    <span class="hobby-tag">🔬 Science Exploration</span>
+    <span class="hobby-tag">🏃 Health &amp; Fitness</span>
+    <span class="hobby-tag">🤝 Volunteering</span>
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" style="background: var(--light); max-width:100%; padding: 4rem 2rem;">
+  <div style="max-width:900px; margin:0 auto;">
+    <h2 class="section-title">Resume</h2>
+    <p style="margin-bottom:1.2rem;">Download my full CV in PDF format:</p>
+    <a href="CV.pdf" download class="hero-btn" style="display:inline-block; background:var(--primary); color:#fff; padding:0.7rem 1.8rem; border-radius:4px; text-decoration:none; font-weight:600;">⬇ Download CV (PDF)</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact-info">
+    <p>📍 65/4 Jayagath Road, Nawinna, Maharagama</p>
+    <p>📞 <a href="tel:+94770653092">0770653092</a></p>
+    <p>✉️ <a href="mailto:Nadithagathsara220@gmail.com">Nadithagathsara220@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2024 H.M.N.G. Sakalasuriya &mdash; All rights reserved.</p>
+</footer>
+
+</body>
+</html>
